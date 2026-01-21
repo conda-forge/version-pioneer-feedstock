@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: version-pioneer
-  version: 0.0.14
+  version: "0.0.15"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/version_pioneer-${{ version }}.tar.gz
-  sha256: 061a1ed3a31050d086eb6c5e162ef75be5bf9b5ae2eb071d681d2abc1d0dc675
+  sha256: 41e02067a2127f81cb7fcfc463bca8c25e32ec7957b88f5bda81e8ba285ac969
 
 build:
   noarch: python
